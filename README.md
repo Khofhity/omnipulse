@@ -2,6 +2,19 @@
 
 OmniPulse is a Flutter app for monitoring public social conversations, with a Python collection worker and a Supabase database. It includes executive briefings, a searchable feed, reply drafts, competitor share of voice, and spike alerts.
 
+**Stack:** Flutter (Dart) · Python · Supabase · Firebase Cloud Messaging · Gemini
+
+## Contents
+
+- [Run the demo](#run-the-demo)
+- [Connect a live workspace](#connect-a-live-workspace)
+- [Daily Pulse](#daily-pulse)
+- [Creator mode, Local Radar, and exports](#creator-mode-local-radar-and-exports)
+- [Replies, crisis escalation, and morning briefings](#replies-crisis-escalation-and-morning-briefings)
+- [Authorized video transcription](#authorized-video-transcription)
+- [Run the worker](#run-the-worker)
+- [Mobile push and web builds](#mobile-push-and-web-builds)
+
 ## Run the demo
 
 ```sh
@@ -21,7 +34,7 @@ The demo opens a sample workspace for Bloom. Change the date range, filter the f
 flutter run -d chrome --dart-define=SUPABASE_URL=https://YOUR_PROJECT.supabase.co --dart-define=SUPABASE_PUBLISHABLE_KEY=YOUR_PUBLISHABLE_KEY
 ```
 
-You can also set `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY` in the gitignored `client.local.json` and run `flutter run -d chrome --dart-define-from-file=client.local.json`. Keep the server secret key in `backend/.env`.
+You can also copy `client.local.example.json` to `client.local.json`, set `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY` in it, and run `flutter run -d chrome --dart-define-from-file=client.local.json`. Keep the server secret key in `backend/.env`.
 
 ### Continue with Google
 
